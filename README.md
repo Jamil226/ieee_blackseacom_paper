@@ -1,4 +1,4 @@
-# V2X Security Implementation - IEEE BlackSeaCom 2026
+# V2X Security Implementation - International Conference on Telecommunications (ICT)
 
 This project implements a secure Device-to-Cloud (D2C) communication protocol for Cellular V2X (C-V2X) environments, focusing on lightweight authentication, replay protection, and real-time emergency messaging.
 
